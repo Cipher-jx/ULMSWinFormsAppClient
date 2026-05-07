@@ -71,7 +71,7 @@ namespace ULMSWinFormsApp.Forms
 
             if (txtMarkStudentId.Text.Length != 13)
             {
-                MessageBox.Show("Student ID must be exactly 13 digits.");
+                MessageBox.Show("Student ID must be 13 digits.");
                 return;
             }
 
